@@ -1,0 +1,1 @@
+synthetic only: double(5)=10
